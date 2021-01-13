@@ -1,6 +1,6 @@
-= BANRI仓库对外API
+# BANRI仓库对外API
 
-== 实例化仓库
+## 实例化仓库
 ```
 $storage = new Storage(
     'http://192.168.0.142:8080', // 对接的URL地址
@@ -10,7 +10,7 @@ $storage = new Storage(
 );
 ```
 
-===  例 创建产品属性
+###  例 创建产品属性
 ```
 $productAttribute = new ProductAttribute($storage);
 $productAttribute->create([
